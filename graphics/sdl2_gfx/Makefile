@@ -1,29 +1,21 @@
 PORTNAME=	sdl2_gfx
-PORTVERSION=	1.0.4
+DISTVERSIONPREFIX=	v
+DISTVERSION=	1.1.0
 CATEGORIES=	graphics
-MASTER_SITES=	http://www.ferzkopp.net/Software/SDL2_gfx/
-DISTNAME=	SDL2_gfx-${PORTVERSION}
 
 MAINTAINER=	amdmi3@FreeBSD.org
 COMMENT=	SDL graphics drawing primitives and other support functions
-WWW=		https://www.ferzkopp.net/Software/SDL_gfx-2.0/
+WWW=		https://www.ferzkopp.net/wordpress/2016/01/02/sdl_gfx-sdl2_gfx/
 
 LICENSE=	ZLIB
+LICENSE_FILE=	${WRKSRC}/LICENSE
 
-USES=		gmake libtool pathfix sdl
+USES=		cmake sdl
+USE_GITHUB=	yes
+GH_ACCOUNT=     ferzkopp
+GH_PROJECT=     SDL2_gfx
 USE_SDL=	sdl2
-GNU_CONFIGURE=	yes
-INSTALL_TARGET=	install-strip
 USE_LDCONFIG=	yes
-
-PORTSCOUT=	limit:^1\.0\.
-
-OPTIONS_DEFINE=	MMX
-
-MMX_CONFIGURE_ENABLE=	mmx
-MMX_CFLAGS=		-DUSE_MMX
-
-post-patch:
-	${TOUCH} -mr ${WRKSRC}/configure.in ${WRKSRC}/aclocal.m4
+CMAKE_OFF=	SDLGFX_DEMOS SDLGFX_TESTS
 
 .include <bsd.port.mk>
