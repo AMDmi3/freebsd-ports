@@ -4,8 +4,11 @@ include/SDL/SDL_gfxPrimitives.h
 include/SDL/SDL_gfxPrimitives_font.h
 include/SDL/SDL_imageFilter.h
 include/SDL/SDL_rotozoom.h
-lib/libSDL_gfx.a
+lib/cmake/SDL_gfx/SDL_gfxConfig.cmake
+lib/cmake/SDL_gfx/SDL_gfxConfigVersion.cmake
+lib/cmake/SDL_gfx/SDL_gfxTargets-%%CMAKE_BUILD_TYPE%%.cmake
+lib/cmake/SDL_gfx/SDL_gfxTargets.cmake
 lib/libSDL_gfx.so
 lib/libSDL_gfx.so.16
-lib/libSDL_gfx.so.16.9.1
+lib/libSDL_gfx.so.16.9.2
 libdata/pkgconfig/SDL_gfx.pc
