@@ -1,5 +1,5 @@
 PORTNAME=	puzzles
-PORTVERSION=	20260923
+PORTVERSION=	20261129
 CATEGORIES=	games
 # upstream does not preserve older versions, mirroring is mandatory
 MASTER_SITES=	https://www.chiark.greenend.org.uk/~sgtatham/puzzles/ \
@@ -20,7 +20,7 @@ USES=		cmake gnome magick:build perl5 pkgconfig
 USE_PERL5=	build
 CMAKE_ARGS=	-DNAME_PREFIX:STRING=sgt-
 
-COMMITHASH=	616da16
+COMMITHASH=	8291b01
 
 DATADIR=	${PREFIX}/share/sgt-puzzles
 PORTDATA=	*
