@@ -10,6 +10,9 @@ MAINTAINER=	amdmi3@FreeBSD.org
 COMMENT=	High level open source game development suite, modules
 WWW=		https://www.bennugd.org/
 
+DEPRECATED=	Abandoned upstream, does not build on !i386 (due to bennugd-core)
+EXPIRATION_DATE=2027-02-15
+
 LIB_DEPENDS=	libbgdrtm.so:devel/bennugd-core \
 		libpng.so:graphics/png
 
