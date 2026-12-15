@@ -10,6 +10,9 @@ MAINTAINER=	amdmi3@FreeBSD.org
 COMMENT=	High level open source game development suite, core libs
 WWW=		https://www.bennugd.org/
 
+DEPRECATED=	Abandoned upstream, does not build on !i386
+EXPIRATION_DATE=2027-02-15
+
 USES=		dos2unix libtool pkgconfig tar:bzip2
 GNU_CONFIGURE=	yes
 CONFIGURE_ARGS=	--bindir="${PREFIX}/libexec"
