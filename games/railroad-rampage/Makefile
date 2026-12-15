@@ -9,6 +9,9 @@ MAINTAINER=	amdmi3@FreeBSD.org
 COMMENT=	Tower Defence-like Arcade and Strategy combination
 WWW=		https://neotron-games.blogspot.com/2009/10/railroad-rampage.html
 
+DEPRECATED=	Abandoned upstream, does not build on !i386 (due to bennugd)
+EXPIRATION_DATE=2027-02-15
+
 BUILD_DEPENDS=	bgdc:devel/bennugd-core \
 		${LOCALBASE}/lib/bennugd/libmod_grproc.so:devel/bennugd-modules
 RUN_DEPENDS=	bgdi:devel/bennugd-core \
