@@ -1,6 +1,6 @@
 PORTNAME=	pipewalker
 DISTVERSIONPREFIX=v
-DISTVERSION=	1.1
+DISTVERSION=	1.2
 CATEGORIES=	games
 
 MAINTAINER=	amdmi3@FreeBSD.org
@@ -14,7 +14,7 @@ USES=		meson sdl pkgconfig
 USE_GITHUB=	yes
 GH_ACCOUNT=	artemsen
 MESON_ARGS=	-Dversion=${DISTVERSION}
-USE_SDL=	sdl2 image2
+USE_SDL=	sdl3
 
 PORTDATA=	*
 
