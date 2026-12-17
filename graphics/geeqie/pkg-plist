@@ -26,7 +26,6 @@ share/bash-completion/completions/geeqie
 %%DATADIR%%/applications/org.geeqie.rotate.desktop
 %%DATADIR%%/applications/org.geeqie.symlink.desktop
 %%DATADIR%%/applications/org.geeqie.tethered-photography.desktop
-%%DATADIR%%/applications/org.geeqie.video-player.desktop
 %%DATADIR%%/org.geeqie.template.desktop
 share/icons/hicolor/scalable/apps/geeqie.svg
 share/icons/hicolor/scalable/apps/org.geeqie.Geeqie.svg
