@@ -1,5 +1,5 @@
 PORTNAME=	instead
-PORTVERSION=	3.6.0
+PORTVERSION=	3.6.1
 CATEGORIES=	games
 
 MAINTAINER=	amdmi3@FreeBSD.org
@@ -12,7 +12,6 @@ LICENSE_FILE=	${WRKSRC}/COPYING
 USES=		cmake compiler:c++11-lang iconv pkgconfig sdl
 USE_GITHUB=	yes
 GH_ACCOUNT=	instead-hub
-GH_TAGNAME=	111f2fa # 3.6.0 + harfbuzz build fix
 USE_SDL=	sdl3 image3 ttf3 mixer3
 
 PORTDOCS=	*
