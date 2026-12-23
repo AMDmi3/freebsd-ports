@@ -1,5 +1,5 @@
 PORTNAME=	liblcf
-PORTVERSION=	0.8.1
+PORTVERSION=	0.8.2
 CATEGORIES=	games
 
 MAINTAINER=	amdmi3@FreeBSD.org
@@ -14,10 +14,9 @@ LIB_DEPENDS=	libicui18n.so:devel/icu \
 		libexpat.so:textproc/expat2 \
 		libinih.so:devel/inih
 
+USES=		cmake compiler:c++14-lang pkgconfig shared-mime-info
 USE_GITHUB=	yes
 GH_ACCOUNT=	EasyRPG
-
-USES=		cmake compiler:c++14-lang pkgconfig shared-mime-info
 USE_LDCONFIG=	yes
 CMAKE_OFF=	LIBLCF_UPDATE_MIMEDB
 
