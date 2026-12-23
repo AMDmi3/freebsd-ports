@@ -1,6 +1,5 @@
 PORTNAME=	easyrpg-player
-PORTVERSION=	0.8.1.1
-PORTREVISION=	2
+PORTVERSION=	0.8.2
 CATEGORIES=	games
 
 MAINTAINER=	amdmi3@FreeBSD.org
@@ -35,15 +34,14 @@ LIB_DEPENDS+=	libicui18n.so:devel/icu \
 BUILD_DEPENDS=	${LOCALBASE}/include/boost/shared_ptr.hpp:devel/boost-libs \
 		${LOCALBASE}/include/nlohmann/json.hpp:devel/nlohmann-json
 
+USES=		cmake:insource compiler:c++14-lang localbase:ldflags pkgconfig \
+		sdl xorg
 USE_GITHUB=	yes
 GH_ACCOUNT=	EasyRPG
 GH_PROJECT=	Player
-
-USES=		cmake:insource compiler:c++14-lang localbase:ldflags pkgconfig \
-		sdl xorg
 CMAKE_ON=	CMAKE_DISABLE_FIND_PACKAGE_Git
 USE_XORG=	pixman
-USE_SDL=	sdl2
+USE_SDL=	sdl3
 
 PORTDOCS=	README.md
 
